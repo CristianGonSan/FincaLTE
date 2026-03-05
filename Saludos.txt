@@ -1,0 +1,19 @@
+Cristian González Santos
+
+PHP 8.3         https://www.php.net/downloads
+Composer        https://getcomposer.org/
+Laravel 11      https://laravel.com/docs/11.x/releases
+Livewire 3      https://livewire.laravel.com/
+AdminLTE3       https://github.com/jeroennoten/Laravel-AdminLTE/wiki
+FontAwesome5    https://fontawesome.com/icons
+
+Spatie Permisions       https://spatie.be/docs/laravel-permission/v6/introduction
+Spatie Media Library    https://spatie.be/docs/laravel-medialibrary/v11/introduction
+Laravel Excel           https://laravel-excel.com/
+DOMPDF                  https://github.com/barryvdh/laravel-dompdf
+
+Visual Studio Code  https://code.visualstudio.com/
+Workbench           https://www.mysql.com/products/workbench/
+XAMPP               https://www.apachefriends.org/es/index.html
+
+php artisan inspire
